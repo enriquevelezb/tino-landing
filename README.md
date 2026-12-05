@@ -6,15 +6,14 @@ Tino is a persistent personal agent. It remembers your goals, watches your sourc
 
 This repository holds the public landing page of Tino, in English (`site/`) and Spanish (`site/es/`).
 
-## What Tino is
+## What the page shows
 
-- A persistent agent that works on its own server and does not wait for you to write.
+- A persistent agent that works without being asked, and a team of specialists that grows with your goals.
 - Integrations with the apps you already use, through the open MCP standard.
-- Memory kept as versioned files, independent of the AI model that reads them.
-- A daily loop that reads your sources, checks them against your goals and leaves a few cards for you to approve.
-- You approve with one tap, and what you approve gets done.
-
-The page also describes where the product is going: skills in an open format, per-tool permissions and autonomy earned through results. Those are the roadmap, not today's release.
+- Skills in an open format.
+- Per-tool permissions: automatic, asks me, not allowed.
+- Autonomy earned through results, never assumed.
+- Memory you can see, correct and take with you, independent of the AI model underneath.
 
 ## Structure
 
